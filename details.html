@@ -1,0 +1,196 @@
+<html >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pet Details</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-image: url('https://media.istockphoto.com/id/1417882544/photo/large-group-of-cats-and-dogs-looking-at-the-camera-on-blue-background.jpg?s=612x612&w=0&k=20&c=kGKANSIFdNfhBJMipyuaKU4BcVE1oELWev9lF2ickE0=');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-position: center;
+    }
+
+    .overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(255,255,255,0.7);
+      z-index: -1;
+    }
+
+    header {
+      background: #ff6f61;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 1.5rem;
+      position: relative;
+    }
+
+    .corner-image {
+      position: absolute;
+      left: 20px;
+      top: 10px;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+      background: #fff;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-size: 1.1rem;
+      padding: 5px 10px;
+      border-radius: 4px;
+      transition: background 0.2s;
+    }
+
+    nav a:hover {
+      background: #e65b50;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+
+    .pet-card {
+      background: white;
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .pet-card img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+    }
+
+    .pet-card h2 {
+      color: teal;
+      margin-bottom: 0.5rem;
+    }
+
+    .pet-card p {
+      font-size: 1.1rem;
+      color: #333;
+      margin: 0.3rem 0;
+    }
+
+    .fun-fact {
+      font-style: italic;
+      color: #555;
+      margin-top: 1rem;
+    }
+
+    button {
+      background: #ff6f61;
+      color: white;
+      border: none;
+      padding: 0.7rem 1.5rem;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-top: 1rem;
+    }
+
+    button:hover {
+      background: #e65b50;
+    }
+
+    footer {
+      background: #ff6f61;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 1.1rem;
+      margin-top: 2rem;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+    }
+
+    .footer-link {
+      margin: 0 15px;
+      color: white;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <header>
+    <img class="corner-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI-MG04BV50n2orzoUsdzaT_ucWVEEdoSDsw&sresize=1024x768&vertical=center" alt="Logo"/>
+    <div style="text-align: center;">
+      <span style="font-size: 50px; font-family:Georgia, 'Times New Roman', Times, serif; font-weight: bold;">
+        HAPPY TAILS
+      </span>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#">Locations</a>
+      <a href="adopt.html"><b>Pet Details</b></a>
+      <a href="#">Contact Us</a>
+    </nav>
+  </header>
+
+  <main class="container">
+   
+    <div class="pet-card">
+      <h2> Charlie</h2>
+      <img src="https://t4.ftcdn.net/jpg/02/90/84/47/360_F_290844781_V4hoIL3E291xvY5nEL7NCaWIoCIQxHfI.jpg" alt="Max the dog" />
+      <p><strong>Age:</strong> 3 months</p>
+      <p><strong>Breed:</strong> Labrador Retriever</p>
+      <p class="fun-fact">Fun Fact: Charlie loves playing fetch and splashing in kiddie pools!</p>
+<button onclick="window.location.href='adoptform.html'">Adopt Me</button>
+    </div>
+
+    <div class="pet-card">
+      <h2> Luna</h2>
+      <img src="https://images.unsplash.com/photo-1567519247585-bf11c3b6bdeb?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Luna the cat" />
+      <p><strong>Age:</strong> 2 months</p>
+      <p><strong>Breed:</strong> Tabby Cat</p>
+      <p class="fun-fact">Fun Fact: Luna can open cabinet doors and hide your socks!</p>
+      <button onclick="window.location.href='adoptform.html'">Adopt Me</button>
+    </div>
+
+    <div class="pet-card">
+      <h2> Rocky</h2>
+      <img src="https://cdn.shopify.com/s/files/1/2456/1591/files/brodie_gsd_large.JPG?v=1588952618" alt="Rocky the dog" />
+      <p><strong>Age:</strong> 4 months</p>
+      <p><strong>Breed:</strong> German Shepherd</p>
+      <p class="fun-fact">Fun Fact: Rocky knows over 10 commands and loves belly rubs!</p>
+      <button onclick="window.location.href='adoptform.html'">Adopt Me</button>
+    </div>
+
+    <div class="pet-card">
+      <h2> Daisy</h2>
+      <img src="https://static.vecteezy.com/system/resources/thumbnails/022/640/897/small/cat-vibrant-cute-loveable-beautiful-gorgeous-photo.jpg" alt="Daisy the cat" />
+      <p><strong>Age:</strong> 3 months</p>
+      <p><strong>Breed:</strong> Persian Cat</p>
+      <p class="fun-fact">Fun Fact: Daisy naps in sunbeams and chirps at birds through the window!</p>
+      <button onclick="window.location.href='adoptform.html'">Adopt Me</button>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Happy Tails | Made with love for pet lovers
+    <br/>
+    <a href="#" class="footer-link">Reviews</a>
+    <a href="#" class="footer-link">Contact Us</a>
+  </footer>
+</body>
+</html>
