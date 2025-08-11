@@ -1,0 +1,194 @@
+
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Find your perfect pet companion at Happy Tails. Adopt dogs, cats, and more!" />
+  <title>PET ADOPTION WEBSITE</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-image: url('https://media.istockphoto.com/id/1417882544/photo/large-group-of-cats-and-dogs-looking-at-the-camera-on-blue-background.jpg?s=612x612&w=0&k=20&c=kGKANSIFdNfhBJMipyuaKU4BcVE1oELWev9lF2ickE0=');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-position: center;
+    }
+
+    header {
+      background: #ff6f61;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 1.5rem;
+    }
+
+    .container {
+      padding: 1rem;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .pet-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      margin: 1rem 0;
+      padding: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .pet-card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    button {
+      background: #ff6f61;
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #e65b50;
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 0.5rem;
+      margin: 0.5rem 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    img.pet-detail {
+      width: 100%;
+      max-width: 350px;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-size: 1.1rem;
+      padding: 5px 10px;
+      border-radius: 4px;
+      transition: background 0.2s;
+    }
+
+    nav a:hover {
+      background: #e65b50;
+    }
+
+    .corner-image {
+      position: absolute;
+      left: 20px;
+      top: 10px;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+      background: #fff;
+    }
+
+    .overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(255,255,255,0.7);
+      z-index: -1;
+    }
+
+    footer {
+      background: #ff6f61;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      position: relative;
+      bottom: 0;
+      width: 100%;
+      font-size: 1.1rem;
+      margin-top: 2rem;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+    }
+
+    .footer-link {
+      margin: 0 15px;
+      color: white;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .pet-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+
+      .corner-image {
+        position: static;
+        display: block;
+        margin: 0 auto 10px auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <header>
+    <div style="background-color:rgb(228, 80, 80); padding: 20px 0 10px 0; position: relative;">
+      <img class="corner-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI-MG04BV50n2orzoUsdzaT_ucWVEEdoSDsw&sresize=1024x768&vertical=center" alt="Logo"/>
+      <div style="text-align: center;">
+        <span style="font-size: 50px; font-family:Georgia, 'Times New Roman', Times, serif; color: white; font-weight: bold;">
+          HAPPY TAILS
+        </span>
+      </div>
+      <nav>
+        <a href="#">Locations</a>
+        <a href="javascript:void(0);" onclick="window.location.href = 'details.html';"><b>Pet Details</b></a>
+        <a href="#">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <center>
+      <h1 style="font-family: 'Times New Roman', Times, serif;color:teal;"><b>"WE ARE LOOKING FOR ANIMAL LOVERS"</b></h1>
+      <h2 style="font-family: 'Times New Roman', Times, serif;color:brown;">Are You Interested?</h2>
+       <video width="640px" height="360px" controls>
+        <source src="WhatsApp Video 2025-08-10 at 10.40.32 AM.mp4" type="video/mp4">
+    </video>
+      <br/>
+      <p style="color:darkred; font-family: 'Times New Roman', Times, serif; font-size: 25px;">
+        Open your heart and home to a deserving companion - find your new best friend today!
+      </p>
+    </center>
+  </main>
+
+  <footer>
+    &copy; 2025 Happy Tails | Made with love for pet lovers
+    <br/>
+    <a href="#" class="footer-link">Reviews</a>
+    <a href="" class="footer-link">Contact Us</a>
+  </footer>
+</body>
+</html>
