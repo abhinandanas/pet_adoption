@@ -1,0 +1,200 @@
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pet Details</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-image: url('https://media.istockphoto.com/id/1417882544/photo/large-group-of-cats-and-dogs-looking-at-the-camera-on-blue-background.jpg?s=612x612&w=0&k=20&c=kGKANSIFdNfhBJMipyuaKU4BcVE1oELWev9lF2ickE0=');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-position: center;
+    }
+
+    .overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(255,255,255,0.7);
+      z-index: -1;
+    }
+
+    header {
+      background: #ff6f61;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 1.5rem;
+      position: relative;
+    }
+
+    .corner-image {
+      position: absolute;
+      left: 20px;
+      top: 10px;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+      background: #fff;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-size: 1.1rem;
+      padding: 5px 10px;
+      border-radius: 4px;
+      transition: background 0.2s;
+    }
+
+    nav a:hover {
+      background: #e65b50;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+
+    .pet-card {
+      background: white;
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .pet-card h2 {
+      color: teal;
+      margin-bottom: 0.5rem;
+    }
+
+    button {
+      background: #ff6f61;
+      color: white;
+      border: none;
+      padding: 0.7rem 1.5rem;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-top: 1rem;
+    }
+
+    button:hover {
+      background: #e65b50;
+    }
+
+    footer {
+      background: #ff6f61;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 1.1rem;
+      margin-top: 2rem;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+    }
+
+    .footer-link {
+      margin: 0 15px;
+      color: white;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <header>
+    <img class="corner-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI-MG04BV50n2orzoUsdzaT_ucWVEEdoSDsw&sresize=1024x768&vertical=center" alt="Logo"/>
+    <div style="text-align: center;">
+      <span style="font-size: 50px; font-family:Georgia, 'Times New Roman', Times, serif; font-weight: bold;">
+        HAPPY TAILS
+      </span>
+    </div>
+    <nav>
+      <a href="pet.html">Home</a>
+      <a href="#">Locations</a>
+      <a href="adopt.html"><b>Pet Details</b></a>
+      <a href="#">Contact Us</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="pet-card">
+      <h2>Adoption Form</h2>
+      <form id="adoptionForm" style="text-align: left; max-width: 500px; margin: 0 auto;">
+        <label for="name">Your Name:</label><br>
+        <input type="text" id="name" name="name" required style="width: 100%; padding: 8px; margin-bottom: 10px;"><br>
+
+        <label for="address">Your Address:</label><br>
+        <input type="text" id="address" name="address" required style="width: 100%; padding: 8px; margin-bottom: 10px;"><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required style="width: 100%; padding: 8px; margin-bottom: 10px;"><br>
+
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" required style="width: 100%; padding: 8px; margin-bottom: 10px;"><br>
+
+        <label for="pet">Select Your Pet:</label><br>
+        <select id="pet" name="pet" required style="width: 100%; padding: 8px; margin-bottom: 10px;">
+          <option value="">-- Choose a Pet --</option>
+          <option value="Charlie">Charlie (Labrador Retriever)</option>
+          <option value="Luna">Luna (Tabby Kitten)</option>
+          <option value="Rocky">Rocky (German Shepherd Puppy)</option>
+          <option value="Daisy">Daisy (Persian Kitten)</option>
+        </select><br>
+
+        <label for="date">Preferred Adoption Date:</label><br>
+        <input type="date" id="date" name="date" required style="width: 100%; padding: 8px; margin-bottom: 10px;"><br>
+
+        <label for="message">Reason for adoption:</label><br>
+        <textarea id="message" name="message" rows="4" required style="width: 100%; padding: 8px; margin-bottom: 10px;"></textarea><br>
+
+        <center>
+          <button type="submit">Submit</button>
+        </center>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("adoptionForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const form = event.target;
+      if (form.checkValidity()) {
+        const name = document.getElementById("name").value;
+        const address = document.getElementById("address").value;
+        const email = document.getElementById("email").value;
+        const phone = document.getElementById("phone").value;
+        const pet = document.getElementById("pet").value;
+        const date = document.getElementById("date").value;
+        const message = document.getElementById("message").value;
+
+        localStorage.setItem("adoptionName", name);
+        localStorage.setItem("adoptionAddress", address);
+        localStorage.setItem("adoptionEmail", email);
+        localStorage.setItem("adoptionPhone", phone);
+        localStorage.setItem("adoptionPet", pet);
+        localStorage.setItem("adoptionDate", date);
+        localStorage.setItem("adoptionMessage", message);
+
+        window.location.href = "confirmation.html";
+      }
+       else 
+      {
+        alert("Please fill out all required fields.");
+      }
+    });
+  </script>
+</body>
+</html>   
