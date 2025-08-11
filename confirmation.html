@@ -1,0 +1,163 @@
+<html >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adoption Confirmation</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-image: url('https://media.istockphoto.com/id/1417882544/photo/large-group-of-cats-and-dogs-looking-at-the-camera-on-blue-background.jpg?s=612x612&w=0&k=20&c=kGKANSIFdNfhBJMipyuaKU4BcVE1oELWev9lF2ickE0=');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-position: center;
+    }
+
+    .overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(255,255,255,0.7);
+      z-index: -1;
+    }
+
+    header {
+      background: #ff6f61;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 1.5rem;
+      position: relative;
+    }
+
+    .corner-image {
+      position: absolute;
+      left: 20px;
+      top: 10px;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+      background: #fff;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-size: 1.1rem;
+      padding: 5px 10px;
+      border-radius: 4px;
+      transition: background 0.2s;
+    }
+
+    nav a:hover {
+      background: #e65b50;
+    }
+
+    .confirmation-box {
+      max-width: 600px;
+      margin: 5rem auto;
+      background: #ffffff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    h1 {
+      color: #ff6f61;
+    }
+
+    .info {
+      font-size: 1.2rem;
+      margin: 1rem 0;
+      color: #333;
+    }
+
+    .fact {
+      font-style: italic;
+      color: #555;
+      margin-top: 2rem;
+    }
+
+    .back-btn {
+      margin-top: 2rem;
+      background-color: #ff6f61;
+      color: white;
+      border: none;
+      padding: 0.7rem 1.5rem;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    .back-btn:hover {
+      background-color: #e65b50;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <header>
+    <img class="corner-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI-MG04BV50n2orzoUsdzaT_ucWVEEdoSDsw&sresize=1024x768&vertical=center" alt="Logo"/>
+    <div style="text-align: center;">
+      <span style="font-size: 50px; font-family:Georgia, 'Times New Roman', Times, serif; font-weight: bold;">
+        HAPPY TAILS
+      </span>
+    </div>
+    <nav>
+      <a href="pet.html">Home</a>
+      <a href="#">Locations</a>
+      <a href="adopt.html"><b>Pet Details</b></a>
+      <a href="#">Contact Us</a>
+    </nav>
+  </header>
+
+  <div class="confirmation-box">
+    <h1>Adoption Request Submitted!</h1>
+    <div class="info" id="petName"></div>
+    <div class="info" id="applicantName"></div>
+    <div class="info" id="applicantAddress"></div>
+    <div class="info" id="email"></div>
+    <div class="info" id="phone"></div>
+    <div class="info" id="reason"></div>
+    <div class="info" id="requestNumber"></div>
+    <div class="fact" id="randomFact"></div>
+    <button class="back-btn" onclick="window.location.href='pet.html'">Back to Home</button>
+  </div>
+
+  <script>
+    const name = localStorage.getItem("adoptionName");
+    const address = localStorage.getItem("adoptionAddress");
+    const email = localStorage.getItem("adoptionEmail");
+    const phone = localStorage.getItem("adoptionPhone");
+    const pet = localStorage.getItem("adoptionPet");
+    const reason = localStorage.getItem("adoptionMessage");
+
+    const requestNumber = "HT-" + Math.floor(100000 + Math.random() * 900000);
+
+    const petFacts = [
+      "Dogs can learn over 100 words!",
+      "Cats sleep for 70% of their lives.",
+      "Rabbits purr when they're happy.",
+      "Goldfish have a memory span of months, not seconds!",
+      "Parrots can mimic human speech.",
+      "Hamsters can run up to 8 miles a night on a wheel."
+    ];
+    const randomFact = petFacts[Math.floor(Math.random() * petFacts.length)];
+
+    document.getElementById("petName").textContent = "Pet Name: " + pet;
+    document.getElementById("applicantName").textContent = "Applicant Name: " + name;
+    document.getElementById("applicantAddress").textContent = "Address: " + address;
+    document.getElementById("email").textContent = "Email: " + email;
+    document.getElementById("phone").textContent = "Phone: " + phone;
+    document.getElementById("reason").textContent = "Reason for Adoption: " + reason;
+    document.getElementById("requestNumber").textContent = "Request Number: " + requestNumber;
+    document.getElementById("randomFact").textContent = "Fun Fact: " + randomFact;
+  </script>
+</body>
+</html>
